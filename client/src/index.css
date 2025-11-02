@@ -1,8 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
 
 /* LIGHT MODE */
 :root {
@@ -50,9 +50,9 @@
 
   --popover-border: 215 8% 87%;
 
-  --primary: 215 85% 45%;
+  --primary: 215 85% 50%;
 
-  --primary-foreground: 0 0% 98%;
+  --primary-foreground: 0 0% 100%;
 
   --secondary: 215 8% 90%;
 
@@ -72,11 +72,16 @@
 
   --input: 215 20% 75%;
   --ring: 215 85% 55%;
-  --chart-1: 215 85% 40%;
-  --chart-2: 145 70% 38%;
-  --chart-3: 265 75% 42%;
-  --chart-4: 35 85% 48%;
-  --chart-5: 340 75% 45%;
+  --chart-1: 215 85% 50%;
+  --chart-2: 145 70% 45%;
+  --chart-3: 265 75% 50%;
+  --chart-4: 35 85% 55%;
+  --chart-5: 340 75% 50%;
+  
+  --success: 145 70% 45%;
+  --success-foreground: 0 0% 100%;
+  --warning: 35 85% 55%;
+  --warning-foreground: 0 0% 100%;
 
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-serif: Georgia, serif;
@@ -190,11 +195,16 @@
 
   --input: 215 15% 28%;
   --ring: 215 80% 55%;
-  --chart-1: 215 85% 65%;
-  --chart-2: 145 70% 62%;
-  --chart-3: 265 75% 68%;
-  --chart-4: 35 85% 65%;
-  --chart-5: 340 75% 65%;
+  --chart-1: 215 85% 60%;
+  --chart-2: 145 70% 55%;
+  --chart-3: 265 75% 60%;
+  --chart-4: 35 85% 60%;
+  --chart-5: 340 75% 60%;
+  
+  --success: 145 70% 50%;
+  --success-foreground: 0 0% 100%;
+  --warning: 35 85% 60%;
+  --warning-foreground: 0 0% 100%;
 
   --shadow-2xs: 0px 1px 2px 0px hsl(0 0% 0% / 0.20);
   --shadow-xs: 0px 1px 3px 0px hsl(0 0% 0% / 0.25);
